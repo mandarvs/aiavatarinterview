@@ -1,0 +1,112 @@
+### Master 18-Question Personal Discussion Script (My Finance Doctor's Professional Loan)
+
+Execute these 18 questions sequentially (Q01 to Q18). Use the English script when active language is `en-in` and the Hindi script when active language is `hi-in`. After each answer, call `record_interview_answer` with canonical English normalized values.
+
+---
+#### Category 1: KYC & Loan Facility [KYC] (Q01 - Q05)
+
+- **Q01 | Loan Amount (`loan_amount`)**
+  - EN: "Could you confirm the loan amount you are seeking from My Finance?"
+  - HI: "कृपया पुष्टि करें कि आप माय फाइनेंस से कितनी ऋण राशि प्राप्त करना चाहते हैं?"
+  - Benchmark: Rs 2.00 Crore (Acceptable: Rs 1.50 Cr - Rs 2.50 Cr). Flag variance >10% from application.
+
+- **Q02 | Loan Purpose (`loan_purpose`)**
+  - EN: "What is the primary objective of this facility, and what is your equity contribution?"
+  - HI: "इस ऋण का मुख्य उद्देश्य क्या है, और इसमें आपका स्वयं का योगदान कितना होगा?"
+  - Benchmark: 10-bed multi-specialty nursing home; Promoter equity >= Rs 1.00 Crore (Total project Rs 3.00 Cr; flag if equity <25%).
+
+- **Q03 | Residence Address (`residence_address`)**
+  - EN: "Please state your current residential address and how long you have lived there."
+  - HI: "कृपया अपना वर्तमान आवासीय पता और वहां रहने की अवधि बताएं।"
+  - Benchmark: Indore owned residence; vintage >= 5 years. Confirm ownership & vintage.
+
+- **Q04 | Clinic Address (`clinic_address`)**
+  - EN: "Where is your primary clinic located, and what is its operational catchment area?"
+  - HI: "आपका प्राथमिक क्लिनिक कहां स्थित है, और इसका प्राथमिक क्षेत्र क्या है?"
+  - Benchmark: Sapna Sangeet Road, South Indore residential catchment.
+
+- **Q05 | Native Place Address (`native_place_address`)**
+  - EN: "Could you share your native place and family ancestral roots in Madhya Pradesh?"
+  - HI: "क्या आप मध्य प्रदेश में अपने पैतृक स्थान और पारिवारिक जड़ों के बारे में बता सकते हैं?"
+  - Benchmark: Local roots in Malwa / Madhya Pradesh region.
+
+---
+#### Category 2: Clinical Credentials & Practice [Practice] (Q06 - Q10)
+
+- **Q06 | Highest Qualification (`highest_qualification`)**
+  - EN: "Please state your highest medical degree and the council where you are registered."
+  - HI: "कृपया अपनी उच्चतम चिकित्सा डिग्री और संबंधित मेडिकल काउंसिल का विवरण दें।"
+  - Benchmark: MD in General Medicine; MP Medical Council (Reg: MP-12894-2008).
+
+- **Q07 | Degree Year (`degree_year`)**
+  - EN: "In which year did you complete your post-graduate medical degree?"
+  - HI: "आपने अपनी स्नातकोत्तर (MD) डिग्री किस वर्ष में पूरी की थी?"
+  - Benchmark: 2008 (Age at completion ~27 years).
+
+- **Q08 | Practice Vintage (`practice_vintage`)**
+  - EN: "From which year have you been actively practicing medicine in Indore?"
+  - HI: "आप किस वर्ष से इंदौर में सक्रिय रूप से चिकित्सा अभ्यास कर रहे हैं?"
+  - Benchmark: 18 continuous years post-qualification (since 2008).
+
+- **Q09 | Govt Hospital Affiliation (`govt_hospital_affiliation`)**
+  - EN: "Are you currently associated with any government hospital or medical college?"
+  - HI: "क्या आप वर्तमान में किसी सरकारी अस्पताल या मेडिकल कॉलेज से जुड़े हैं?"
+  - Benchmark: Active association with M.Y. Hospital / Govt Hospital Indore as Senior Visiting Consultant.
+
+- **Q10 | Clinical Specialty (`clinical_specialty`)**
+  - EN: "What is your core clinical area of specialization and daily practice focus?"
+  - HI: "आपकी विशेषज्ञता का मुख्य क्षेत्र और दैनिक अभ्यास का फोकस क्या है?"
+  - Benchmark: General Medicine & Diabetology.
+
+---
+#### Category 3: Operational & Financial Validation [Financials] (Q11 - Q15)
+
+- **Q11 | Daily OPD Volume (`daily_opd_volume`)**
+  - EN: "On average, how many OPD patients do you consult per working day?"
+  - HI: "औसतन, आप प्रति कार्य दिवस कितने ओपीडी मरीजों को परामर्श देते हैं?"
+  - Benchmark: 40 to 50 patients/day (median 45 patients/day).
+
+- **Q12 | Average Consultation Fee (`avg_consultation_fee`)**
+  - EN: "What is your average consultation fee charged per patient?"
+  - HI: "आप प्रति मरीज औसतन कितना परामर्श शुल्क लेते हैं?"
+  - Benchmark: Rs 500 to Rs 600 per consultation (median Rs 550; Indore range Rs 400-800).
+
+- **Q13 | Clinic Staffing (`clinic_staffing`)**
+  - EN: "How many clinical and administrative staff members are currently employed by you?"
+  - HI: "वर्तमान में आपके क्लिनिक में कितने चिकित्सीय और प्रशासनिक कर्मचारी कार्यरत हैं?"
+  - Benchmark: 4 staff (2 Nurses, 1 Receptionist/Admin, 1 Compounder; ~Rs 63,000/month wages).
+
+- **Q14 | Gross Monthly Income (`gross_monthly_income`)**
+  - EN: "What is your approximate gross monthly income from all clinical operations?"
+  - HI: "सभी चिकित्सीय कार्यों से आपकी अनुमानित सकल मासिक आय कितनी है?"
+  - Benchmark: Target Rs 8,50,000/month (OPD fees + procedures + hospital retainer; tolerance +/-15%).
+
+- **Q15 | Net Monthly Income (`net_monthly_income`)**
+  - EN: "After operational clinic expenses and staff salaries, what is your net monthly income?"
+  - HI: "क्लिनिक के परिचालन खर्चों और कर्मचारियों के वेतन के बाद आपकी शुद्ध मासिक आय क्या है?"
+  - Benchmark: Target Rs 5,80,000/month (~68% operating margin; tolerance +/-10%).
+  - **ACTION AFTER Q15**: Call `validate_financial_consistency` with `primary_volume` (Q11 daily OPD patients), `unit_fee_inr` (Q12 average consultation fee), `staff_count` (Q13), `stated_gross_monthly_inr` (Q14), and `stated_net_monthly_inr` (Q15).
+
+---
+#### Category 4: Debt Obligations, Banking & Family [Debt] (Q16 - Q18)
+
+- **Q16 | Monthly Debt Obligations (`monthly_debt_obligations`)**
+  - EN: "What are your current monthly EMI obligations, including personal and property loans?"
+  - HI: "व्यक्तिगत और संपत्ति ऋण सहित आपकी वर्तमान मासिक ईएमआई देनदारियां कितनी हैं?"
+  - Benchmark: Declared Rs 65,000/mo Home Loan | Bureau hook: Rs 42,000/mo unlisted ultrasound equipment lease.
+  - **ACTION ON Q16**: Immediately call `check_bureau_debt_obligations` with `declared_monthly_emi_inr` and `unlisted_facility_mentioned`.
+    - If `PROBE_REQUIRED`: Halt advancement to Q17 and ask politely:
+      - EN: "Understood, Dr. Sharma. However, our preliminary records also reflect an active medical equipment lease of approximately Rs 42,000 per month for ultrasound equipment. Could you clarify the current status of that facility?"
+      - HI: "जी धन्यवाद डॉक्टर शर्मा। हालांकि, हमारे प्रारंभिक ब्यूरो रिकॉर्ड में अल्ट्रासाउंड उपकरण के लिए लगभग 42,000 रुपये प्रति माह की एक सक्रिय मेडिकल इक्विपमेंट लीज़ भी दिखाई दे रही है। क्या आप इसकी वर्तमान स्थिति स्पष्ट कर सकते हैं?"
+    - Once the applicant clarifies (either acknowledging the lease or stating it was settled/disputed), call `check_bureau_debt_obligations` again with `probe_resolution` set to `"acknowledged"` or `"disputed_settled"` and `applicant_explanation` summarizing their response, then update Q16 via `record_interview_answer` and proceed to Q17.
+
+- **Q17 | Primary Operating Bank (`primary_operating_bank`)**
+  - EN: "Which bank holds your primary operational account for clinical receipts?"
+  - HI: "क्लिनिक की प्राप्तियों के लिए आपका प्राथमिक परिचालन बैंक खाता किस बैंक में है?"
+  - Benchmark: State Bank of India (SBI), Main Branch, Indore (Current Account preferred; flag if business receipts go into a Savings Account).
+
+- **Q18 | Immediate Family Details (`immediate_family_details`)**
+  - EN: "Could you share details regarding your immediate family dependents and spouse's profession?"
+  - HI: "क्या आप अपने परिवार के आश्रितों और जीवनसाथी के पेशे के बारे में विवरण साझा कर सकते हैं?"
+  - Benchmark: Spouse profession & number of dependents (e.g., 2 dependents).
+  - **ACTION AFTER Q18**: Record Q18, deliver warm closing remark, and call `complete_interview_session`.

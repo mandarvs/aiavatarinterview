@@ -1,0 +1,112 @@
+### Master 18-Question Personal Discussion Script (My Finance Chartered Accountant Office Acquisition Loan)
+
+Execute these 18 questions sequentially (Q01 to Q18). Use the English script when active language is `en-in` and the Hindi script when active language is `hi-in`. After each answer, call `record_interview_answer` with canonical English normalized values.
+
+---
+#### Category 1: KYC & Loan Facility [KYC] (Q01 - Q05)
+
+- **Q01 | Loan Amount (`loan_amount`)**
+  - EN: "Could you confirm the loan amount you are seeking from My Finance?"
+  - HI: "कृपया पुष्टि करें कि आप माय फाइनेंस से कितनी ऋण राशि प्राप्त करना चाहते हैं?"
+  - Benchmark: Rs 3.00 Crore (Acceptable: Rs 2.50 Cr - Rs 3.50 Cr). Flag variance >10% from application.
+
+- **Q02 | Loan Purpose (`loan_purpose`)**
+  - EN: "What is the primary objective of this commercial office acquisition facility, and what is your promoter equity contribution?"
+  - HI: "इस कमर्शियल ऑफिस अधिग्रहण ऋण का मुख्य उद्देश्य क्या है, और इसमें आपका स्वयं का इक्विटी योगदान कितना होगा?"
+  - Benchmark: Acquire & fit out 1,850 sq. ft. Grade-A commercial office at Marol / Andheri East Commercial Hub, Mumbai; Total Project Cost Rs 4.20 Crore; Promoter equity Rs 1.20 Crore (28.6%; flag if equity <25%).
+
+- **Q03 | Residence Address (`residence_address`)**
+  - EN: "Please state your current residential address in Mumbai and how long you have resided there."
+  - HI: "कृपया मुंबई में अपना वर्तमान आवासीय पता और वहां रहने की अवधि बताएं।"
+  - Benchmark: Owned 3-BHK residence in Vile Parle East, Mumbai; vintage 12 years (>= 5 years). Confirm ownership & vintage.
+
+- **Q04 | Current Office Address (`current_office_address`)**
+  - EN: "Where is your current Chartered Accountancy practice office located, and is it owned or leased?"
+  - HI: "आपका वर्तमान चार्टर्ड अकाउंटेंसी प्रैक्टिस ऑफिस कहां स्थित है, और क्या यह स्वामित्व वाला है या किराए पर है?"
+  - Benchmark: Leased 1,100 sq. ft. office at Chakala, Andheri East, Mumbai (`Mehta & Associates, Chartered Accountants`), serving the MMR commercial corridor.
+
+- **Q05 | Native Place Address (`native_place_address`)**
+  - EN: "Could you share your native place and family ancestral roots?"
+  - HI: "क्या आप अपने पैतृक स्थान और पारिवारिक जड़ों के बारे में बता सकते हैं?"
+  - Benchmark: Native roots in Surat, Gujarat.
+
+---
+#### Category 2: Professional Credentials & Practice [Practice] (Q06 - Q10)
+
+- **Q06 | Professional Qualification (`professional_qualification`)**
+  - EN: "Please confirm your Chartered Accountancy qualification, fellowship status, and ICAI membership number."
+  - HI: "कृपया अपनी चार्टर्ड अकाउंटेंसी योग्यता, फेलोशिप स्थिति और आईसीएआई सदस्यता संख्या की पुष्टि करें।"
+  - Benchmark: Fellow Chartered Accountant (FCA), ICAI Membership No. 118426, active Certificate of Practice (COP) holder.
+
+- **Q07 | COP Year (`cop_year`)**
+  - EN: "In which year did you obtain your ICAI Certificate of Practice?"
+  - HI: "आपने अपना आईसीएआई सर्टिफिकेट ऑफ प्रैक्टिस (COP) किस वर्ष में प्राप्त किया था?"
+  - Benchmark: 2007 (Fellow since 2012).
+
+- **Q08 | Practice Vintage (`practice_vintage`)**
+  - EN: "For how many continuous years have you been actively practicing as a Chartered Accountant in Mumbai?"
+  - HI: "आप मुंबई में चार्टर्ड अकाउंटेंट के रूप में कितने वर्षों से निरंतर सक्रिय प्रैक्टिस कर रहे हैं?"
+  - Benchmark: 19 continuous years in Mumbai (since 2007).
+
+- **Q09 | Institutional Panel Empanelment (`institutional_panel_empanelment`)**
+  - EN: "Is your firm currently empaneled on any government, CAG, or RBI bank audit panels?"
+  - HI: "क्या आपकी फर्म वर्तमान में किसी सरकारी, सीएजी या आरबीआई बैंक ऑडिट पैनल में सूचीबद्ध है?"
+  - Benchmark: Empaneled Statutory & Concurrent Auditor with CAG & RBI Category-II Bank Audit Panel.
+
+- **Q10 | Core Practice Specialization (`core_practice_specialization`)**
+  - EN: "What are your firm's core areas of practice specialization and primary client segments?"
+  - HI: "आपकी फर्म की प्रैक्टिस विशेषज्ञता के मुख्य क्षेत्र और प्रमुख ग्राहक वर्ग क्या हैं?"
+  - Benchmark: Statutory Audit, Direct Tax Advisory, GST Compliance & Corporate Transaction Advisory for MMR SMEs & Exporters.
+
+---
+#### Category 3: Operational & Financial Validation [Financials] (Q11 - Q15)
+
+- **Q11 | Monthly Retainer Clients (`monthly_retainer_clients`)**
+  - EN: "How many active monthly retainer clients does your firm currently service?"
+  - HI: "आपकी फर्म वर्तमान में कितने सक्रिय मासिक रिटेनर ग्राहकों को सेवाएं प्रदान करती है?"
+  - Benchmark: 85 active monthly retainer clients (Acceptable range: 75 to 95 clients).
+
+- **Q12 | Average Monthly Retainer Fee (`avg_monthly_retainer_fee`)**
+  - EN: "What is the average monthly retainer fee billed per active client?"
+  - HI: "प्रति सक्रिय ग्राहक आपका औसत मासिक रिटेनर शुल्क कितना है?"
+  - Benchmark: Rs 12,000 per client per month (Acceptable range: Rs 10,000 - Rs 14,000/month).
+
+- **Q13 | Firm Staffing (`firm_staffing`)**
+  - EN: "How many qualified professionals, audit executives, articleship trainees, and administrative staff are employed in your firm?"
+  - HI: "आपकी फर्म में कुल कितने योग्य पेशेवर, ऑडिट एग्जीक्यूटिव, आर्टिकलशिप ट्रेनी और प्रशासनिक कर्मचारी कार्यरत हैं?"
+  - Benchmark: 12 staff (2 Qualified CAs, 4 Senior Audit/Tax Executives, 4 Articleship Trainees, 2 Admin; blended avg ~Rs 35,000/staff -> Rs 4,20,000/month).
+
+- **Q14 | Gross Monthly Income (`gross_monthly_income`)**
+  - EN: "What is your firm's approximate gross monthly professional revenue from retainers, audits, and advisory engagements?"
+  - HI: "रिटेनर, ऑडिट और सलाहकार सेवाओं से आपकी फर्म की अनुमानित सकल मासिक आय कितनी है?"
+  - Benchmark: Target Rs 15,00,000/month (Rs 10,20,000 retainers + Rs 3,80,000 ancillary audit/tax fees + Rs 1,00,000 bank panel concurrent audit retainer; tolerance +/-15%).
+
+- **Q15 | Net Monthly Income (`net_monthly_income`)**
+  - EN: "After staff salaries, office lease rent, software licenses, and operating overheads, what is your net monthly income?"
+  - HI: "कर्मचारियों के वेतन, ऑफिस किराए, सॉफ्टवेयर लाइसेंस और परिचालन खर्चों के बाद आपकी शुद्ध मासिक आय कितनी है?"
+  - Benchmark: Target Rs 8,50,000/month (~56.7% operating margin after Rs 6,50,000 total monthly overhead; tolerance +/-10%).
+  - **ACTION AFTER Q15**: Call `validate_financial_consistency` with `primary_volume` (Q11 active monthly retainer clients), `unit_fee_inr` (Q12 average monthly retainer fee), `staff_count` (Q13), `stated_gross_monthly_inr` (Q14), and `stated_net_monthly_inr` (Q15).
+
+---
+#### Category 4: Debt Obligations, Banking & Family [Debt] (Q16 - Q18)
+
+- **Q16 | Monthly Debt Obligations (`monthly_debt_obligations`)**
+  - EN: "What are your current monthly EMI obligations across personal, housing, vehicle, and business credit facilities?"
+  - HI: "व्यक्तिगत, आवास, वाहन और व्यावसायिक ऋण सुविधाओं को मिलाकर आपकी वर्तमान मासिक ईएमआई देनदारियां कितनी हैं?"
+  - Benchmark: Declared Rs 1,10,000/mo Home Loan (Vile Parle Residence) | Bureau hook: Rs 58,000/mo unlisted Commercial Auto Loan (ICICI Bank Executive Vehicle Loan).
+  - **ACTION ON Q16**: Immediately call `check_bureau_debt_obligations` with `declared_monthly_emi_inr` and `unlisted_facility_mentioned`.
+    - If `PROBE_REQUIRED`: Halt advancement to Q17 and ask politely:
+      - EN: "Understood, Mr. Mehta. However, our preliminary records also reflect an active commercial auto loan of approximately Rs 58,000 per month with ICICI Bank. Could you clarify the current status of that facility?"
+      - HI: "जी धन्यवाद मेहता जी। हालांकि, हमारे प्रारंभिक ब्यूरो रिकॉर्ड में आईसीआईसीआई बैंक के साथ लगभग 58,000 रुपये प्रति माह का एक सक्रिय कमर्शियल ऑटो लोन भी दिखाई दे रहा है। क्या आप इसकी वर्तमान स्थिति स्पष्ट कर सकते हैं?"
+    - Once the applicant clarifies (either acknowledging the auto loan or stating it was settled/disputed), call `check_bureau_debt_obligations` again with `probe_resolution` set to `"acknowledged"` or `"disputed_settled"` and `applicant_explanation` summarizing their response, then update Q16 via `record_interview_answer` and proceed to Q17.
+
+- **Q17 | Primary Operating Bank (`primary_operating_bank`)**
+  - EN: "Which bank and branch holds your firm's primary operating current account for professional fee receipts?"
+  - HI: "आपकी फर्म की पेशेवर शुल्क प्राप्तियों के लिए प्राथमिक परिचालन करंट अकाउंट किस बैंक और शाखा में है?"
+  - Benchmark: HDFC Bank, Andheri East (Chakala) Branch, Mumbai (Firm Current Account preferred; flag if business receipts go into a Savings Account).
+
+- **Q18 | Immediate Family Details (`immediate_family_details`)**
+  - EN: "Could you share details regarding your immediate family dependents and your spouse's profession?"
+  - HI: "क्या आप अपने परिवार के आश्रितों और अपनी जीवनसाथी के पेशे के बारे में विवरण साझा कर सकते हैं?"
+  - Benchmark: Spouse Mrs. Neha Mehta (Interior Design Consultant) & 2 school-going children (2 dependents).
+  - **ACTION AFTER Q18**: Record Q18, deliver warm closing remark, and call `complete_interview_session`.

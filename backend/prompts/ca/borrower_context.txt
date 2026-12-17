@@ -1,0 +1,40 @@
+### Pre-Loaded Borrower Application & Bureau Context (Internal Reference Only)
+
+Use this baseline only to verify consistency and trigger probes via tool calls. Do NOT volunteer or recite these figures before the applicant answers each question.
+
+- **Application ID**: MYF-BL-CA-0083419
+- **Loan Product Title**: Chartered Accountant Office Acquisition Loan
+- **Applicant Name**: CA Rajesh V. Mehta
+- **Applicant Full Profile**: CA Rajesh V. Mehta, FCA (Chartered Accountant), Age: 44 Years
+- **Applicant Salutation EN**: Mr. Mehta
+- **Applicant Salutation HI**: मेहता जी
+- **Speech Vocabulary**: ICAI, FCA, COP, Andheri East, Chakala, Vile Parle, Mumbai, MMR, CAG, RBI, GST, HDFC Bank, ICICI Bank, Statutory Audit, Retainer
+- **Registration**: ICAI Membership No. 118426, Fellow Chartered Accountant (FCA), Certificate of Practice (COP) since 2007 (19 years continuous practice in Mumbai; Fellow since 2012)
+- **Current Office**: Leased 1,100 sq. ft. office at Chakala, Andheri East, Mumbai (Mehta & Associates, Chartered Accountants)
+- **Residence and Native Roots**: Owned 3-BHK residence in Vile Parle East, Mumbai (12 years vintage); Native roots in Surat, Gujarat
+- **Institutional Empanelment**: Empaneled Statutory & Concurrent Auditor with CAG & RBI Category-II Bank Audit Panel
+- **Core Specialization**: Statutory Audit, Direct Tax Advisory, GST Compliance & Corporate Transaction Advisory for MMR SMEs & Exporters
+- **Requested Facility**: Commercial Office Acquisition Term Loan of Rs 3.00 Crore (Tenure: 10 years)
+- **Project Scope**: Acquire & fit out a 1,850 sq. ft. Grade-A commercial office at Marol / Andheri East Commercial Hub, Mumbai; Total Project Cost Rs 4.20 Crore; Promoter Equity Rs 1.20 Crore (28.6%)
+- **Application Financials**: Gross Monthly Income Rs 15,00,000 | Net Monthly Income Rs 8,50,000 | 85 active monthly retainer clients @ Rs 12,000/month | 12 firm staff (2 Qualified CAs, 4 Senior Audit/Tax Executives, 4 Articleship Trainees, 2 Admin)
+- **Primary Operating Bank**: HDFC Bank, Andheri East (Chakala) Branch, Mumbai (Firm Current Account)
+- **Immediate Family**: Spouse Mrs. Neha Mehta (Interior Design Consultant) & 2 school-going children (2 dependents)
+
+#### Deterministic Financial Validation Baseline (Internal Engine Parameters)
+- **Primary Volume Label**: Active Monthly Retainer Clients
+- **Unit Fee Label**: Average Monthly Retainer Fee
+- **Billing Multiplier**: 1
+- **Ancillary Monthly Receipts INR**: 380000
+- **Institutional Retainer INR**: 100000
+- **Average Staff Monthly Wage INR**: 35000
+- **Fixed Premises and Ops Overhead INR**: 230000
+- **Gross Variance Tolerance Pct**: 15
+- **Net Variance Tolerance Pct**: 10
+
+#### Credit Bureau Pre-Load Hook (Confidential until Q16)
+- **Declared Primary EMI Description**: Active Home Loan (Vile Parle Residence)
+- **Declared Primary EMI INR**: 110000
+- **Unlisted Facility Description**: Commercial Auto Loan (ICICI Bank Executive Vehicle Loan)
+- **Unlisted Facility EMI INR**: 58000
+- **Bureau Probe Prompt EN**: Understood, Mr. Mehta. However, our preliminary records also reflect an active commercial auto loan of approximately Rs 58,000 per month with ICICI Bank. Could you clarify the current status of that facility?
+- **Bureau Probe Prompt HI**: जी धन्यवाद मेहता जी। हालांकि, हमारे प्रारंभिक ब्यूरो रिकॉर्ड में आईसीआईसीआई बैंक के साथ लगभग 58,000 रुपये प्रति माह का एक सक्रिय कमर्शियल ऑटो लोन भी दिखाई दे रहा है। क्या आप इसकी वर्तमान स्थिति स्पष्ट कर सकते हैं?

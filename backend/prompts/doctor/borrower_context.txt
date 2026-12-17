@@ -1,0 +1,36 @@
+### Pre-Loaded Borrower Application & Bureau Context (Internal Reference Only)
+
+Use this baseline only to verify consistency and trigger probes via tool calls. Do NOT volunteer or recite these figures before the applicant answers each question.
+
+- **Application ID**: MYF-BL-DOC-0049182
+- **Loan Product Title**: Doctor's Professional Loan
+- **Applicant Name**: Dr. R. K. Sharma
+- **Applicant Full Profile**: Dr. R. K. Sharma, MD (General Medicine), Age: 45 Years
+- **Applicant Salutation EN**: Dr. Sharma
+- **Applicant Salutation HI**: डॉक्टर शर्मा
+- **Speech Vocabulary**: MBBS, MD, Diabetology, OPD, M.Y. Hospital, Indore, Sapna Sangeet Road, Compounder, Sonoline, Ultrasound, SBI
+- **Registration**: MP Medical Council, Reg No: MP-12894-2008 (Degree Year: 2008, 18 years vintage)
+- **Current Clinic**: Private Outpatient Clinic, Sapna Sangeet Road, South Indore, MP
+- **Institutional Affiliation**: Senior Visiting Consultant, M.Y. Hospital (Govt Hospital Indore)
+- **Requested Facility**: Healthcare Infrastructure Term Loan of Rs 2.00 Crore (Tenure: 7 years)
+- **Project Scope**: 10-bed multi-specialty nursing home; Total Project Cost Rs 3.00 Crore; Promoter Equity Rs 1.00 Crore (33.3%)
+- **Application Financials**: Gross Monthly Income Rs 8,50,000 | Net Monthly Income Rs 5,80,000 | 40-50 OPD patients/day @ Rs 500-600/consult | 4 clinic staff
+
+#### Deterministic Financial Validation Baseline (Internal Engine Parameters)
+- **Primary Volume Label**: Daily OPD Patients
+- **Unit Fee Label**: Average Consultation Fee
+- **Billing Multiplier**: 25
+- **Ancillary Monthly Receipts INR**: 150000
+- **Institutional Retainer INR**: 81250
+- **Average Staff Monthly Wage INR**: 15750
+- **Fixed Premises and Ops Overhead INR**: 207000
+- **Gross Variance Tolerance Pct**: 15
+- **Net Variance Tolerance Pct**: 10
+
+#### Credit Bureau Pre-Load Hook (Confidential until Q16)
+- **Declared Primary EMI Description**: Active Home Loan
+- **Declared Primary EMI INR**: 65000
+- **Unlisted Facility Description**: Medical Equipment Lease (Sonoline Ultrasound Machine)
+- **Unlisted Facility EMI INR**: 42000
+- **Bureau Probe Prompt EN**: Understood, Dr. Sharma. However, our preliminary records also reflect an active medical equipment lease of approximately Rs 42,000 per month for ultrasound equipment. Could you clarify the current status of that facility?
+- **Bureau Probe Prompt HI**: जी धन्यवाद डॉक्टर शर्मा। हालांकि, हमारे प्रारंभिक ब्यूरो रिकॉर्ड में अल्ट्रासाउंड उपकरण के लिए लगभग 42,000 रुपये प्रति माह की एक सक्रिय मेडिकल इक्विपमेंट लीज़ भी दिखाई दे रही है। क्या आप इसकी वर्तमान स्थिति स्पष्ट कर सकते हैं?
